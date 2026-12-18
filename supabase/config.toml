@@ -1,0 +1,8 @@
+[functions.meta-webhook]
+verify_jwt = false
+
+[functions.meta-oauth-callback]
+verify_jwt = false
+
+[functions.meta-oauth-complete]
+verify_jwt = false

@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "XSell by XGoo",
+    "slug": "xsell-mobile",
+    "scheme": "xsell",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.xgoo.xsell" },
+    "android": { "package": "com.xgoo.xsell", "adaptiveIcon": { "backgroundColor": "#FF4B0B" } },
+    "plugins": ["expo-router"]
+  }
+}

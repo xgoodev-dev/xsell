@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <body style="margin:0;padding:0;background:#F6F3F1;font-family:Arial,Helvetica,sans-serif;color:#24140F;">
+    <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;">
+      Confirm your email to finish creating your XSell account.
+    </div>
+
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background:#F6F3F1;padding:32px 12px;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="max-width:600px;background:#FFFFFF;border-radius:18px;overflow:hidden;">
+            <tr>
+              <td style="padding:18px 22px;background:#FFFFFF;border-bottom:1px solid #EEE7E3;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td width="72%" align="left" valign="middle" style="background:#FFFFFF;">
+                      <img src="https://mpeiawldwhcsfxilehne.supabase.co/storage/v1/object/public/xsell-email-logos/xsell-logo.png" alt="XSell" width="190" style="display:block;width:190px;max-width:100%;height:auto;border:0;" />
+                    </td>
+                    <td width="28%" align="center" valign="middle" style="padding:8px;background:#FFFFFF;">
+                      <img src="https://mpeiawldwhcsfxilehne.supabase.co/storage/v1/object/public/xsell-email-logos/xgoo-logo-transparent.png" alt="XGoo" width="92" style="display:block;width:92px;max-width:100%;height:auto;border:0;" />
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:36px 32px 14px;">
+                <div style="font-size:12px;font-weight:bold;letter-spacing:1.5px;color:#8F2D0B;">YOUR SOCIAL SELLING ASSISTANT</div>
+                <h1 style="margin:12px 0 10px;font-size:28px;line-height:1.2;color:#351508;">Confirm your email</h1>
+                <p style="margin:0;font-size:16px;line-height:1.6;color:#625650;">Welcome to XSell. Confirm your email address to finish setting up your account and manage your business channels in one place.</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td align="center" style="padding:20px 32px 24px;">
+                <a href="{{ .ConfirmationURL }}" style="display:inline-block;background:#FF4B0B;color:#FFFFFF;text-decoration:none;font-size:16px;font-weight:bold;padding:15px 28px;border-radius:12px;">Confirm email address</a>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:0 32px 30px;">
+                <p style="margin:0 0 8px;font-size:13px;line-height:1.6;color:#81746F;">If the button doesn’t work, copy and paste this link into your browser:</p>
+                <p style="margin:0;font-size:12px;line-height:1.6;word-break:break-all;"><a href="{{ .ConfirmationURL }}" style="color:#8F2D0B;">{{ .ConfirmationURL }}</a></p>
+                <p style="margin:20px 0 0;font-size:13px;line-height:1.6;color:#81746F;">If you didn’t create an XSell account, you can ignore this email.</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:18px 32px;background:#F6F3F1;border-top:1px solid #EEE7E3;">
+                <p style="margin:0;font-size:12px;line-height:1.6;color:#81746F;text-align:center;">XSell by XGoo<br />Your Social Selling Assistant</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
